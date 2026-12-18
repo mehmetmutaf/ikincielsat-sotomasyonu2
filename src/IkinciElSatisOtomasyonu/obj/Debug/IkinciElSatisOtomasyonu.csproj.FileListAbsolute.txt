@@ -1,0 +1,7 @@
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\bin\Debug\IkinciElSatisOtomasyonu.exe.config
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\bin\Debug\IkinciElSatisOtomasyonu.exe
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\bin\Debug\IkinciElSatisOtomasyonu.pdb
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\obj\Debug\IkinciElSatisOtomasyonu.csproj.AssemblyReference.cache
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\obj\Debug\IkinciElSatisOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\obj\Debug\IkinciElSatisOtomasyonu.exe
+C:\Users\Mutaf\Desktop\2.el satış proje\src\IkinciElSatisOtomasyonu\obj\Debug\IkinciElSatisOtomasyonu.pdb
